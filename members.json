@@ -1,7 +1,26 @@
 [
     {
-        "name": "radmehr",
-        "member_id": 101,
+        "name": "Alex",
+        "member_id": 1001,
+        "borrowed_books": [
+            "9780547928227"
+        ]
+    },
+    {
+        "name": "Sarah",
+        "member_id": 1002,
+        "borrowed_books": [
+            "9780132350884"
+        ]
+    },
+    {
+        "name": "Daniel",
+        "member_id": 1003,
+        "borrowed_books": []
+    },
+    {
+        "name": "Emma",
+        "member_id": 1004,
         "borrowed_books": []
     }
 ]
